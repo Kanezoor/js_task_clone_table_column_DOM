@@ -1,0 +1,2 @@
+document.addEventListener("DOMContentLoaded",function(){var e=document.querySelector("table");if(e){if(window.__secondColCloned)return;window.__secondColCloned=!0;var n=!0,l=!1,o=void 0;try{for(var t,r=e.rows[Symbol.iterator]();!(n=(t=r.next()).done);n=!0){var d=t.value;if(!(d.cells.length<2)){var c=d.cells[1].cloneNode(!0);c.dataset.cloned="second-column",d.insertBefore(c,d.cells[d.cells.length-1])}}}catch(e){l=!0,o=e}finally{try{n||null==r.return||r.return()}finally{if(l)throw o}}}});
+//# sourceMappingURL=index.7c199fba.js.map
